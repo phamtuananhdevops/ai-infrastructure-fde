@@ -61,7 +61,7 @@
 | 22 | GPU & AI Serving | TTFT, throughput, p95 and concurrency benchmark | Not started |
 | 23 | GPU & AI Serving | Quantization and performance optimization | Not started |
 | 24 | GPU & AI Serving | End-to-end inference demo and incident runbook | Not started |
-| 25 | Enterprise Forward Deployment | Customer discovery and English questions | Not started |
+| 25 | Enterprise Forward Deployment | Customer discovery, English questions and [AI API customer pilot lab](labs/w25-customer-pilot/README.md) | Not started |
 | 26 | Enterprise Forward Deployment | Reference architecture and trade-offs | Not started |
 | 27 | Enterprise Forward Deployment | Environment profiles and deployment packaging | Not started |
 | 28 | Enterprise Forward Deployment | Security, private registry, secrets and audit | Not started |

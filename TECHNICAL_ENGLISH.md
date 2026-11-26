@@ -33,6 +33,8 @@ Build practical spoken and written English for infrastructure incidents, custome
 | 25–32 | Customer discovery, status updates, risks and handover | Role-play transcripts and deployment notes |
 | 33–36 | Technical interviews and architecture presentations | Mock interview responses |
 
+For a 60-second customer update after a simulated API timeout, use the speaking drill in the [Week 25 customer pilot lab](labs/w25-customer-pilot/README.md#technical-english).
+
 ## Reusable communication patterns
 - Symptom: "The service is returning HTTP 502 errors."
 - Investigation: "I checked the application logs and the upstream connection."
